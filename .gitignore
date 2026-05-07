@@ -1,0 +1,49 @@
+# 환경변수 (API 키 포함 — 절대 커밋 금지)
+.env
+
+# 생성 파일 (실행 시 자동 생성됨)
+dashboard_v9.html
+dashboard_data.json
+arch_sites.json
+
+# 누적 이력 파일 (대용량, 로컬 전용)
+dashboard_history.json
+dashboard_history.bak.json
+
+# 사용자 운영 데이터 (로컬 전용)
+crm_data.json
+builders_manual.json
+dart_corp_codes.json
+ssangkom.db
+
+# 임시 엑셀 파일 (자동 생성된 것만 제외, 통계 원본 데이터는 포함)
+~$*.xlsx
+~$*.xls
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 가상환경
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 로그
+*.log
